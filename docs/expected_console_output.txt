@@ -1,0 +1,30 @@
+VCD info: dumpfile build/multiplier_4bit.vcd opened for output.
+======================================================================
+  4-Bit Multiplier Testbench : array multiplier vs shift-and-add
+======================================================================
+  Phase 1 : directed vectors
+  Time(ns) |   A x  B | Expected | Array | Shift-Add | Result
+  ---------+----------+----------+-------+-----------+-------
+        10 |  0 x  0 |     0    |    0  |      0    | PASS
+        20 |  1 x  1 |     1    |    1  |      1    | PASS
+        30 |  2 x  3 |     6    |    6  |      6    | PASS
+        40 |  3 x  5 |    15    |   15  |     15    | PASS
+        50 |  5 x  5 |    25    |   25  |     25    | PASS
+        60 |  7 x  9 |    63    |   63  |     63    | PASS
+        70 | 10 x 12 |   120    |  120  |    120    | PASS
+        80 | 13 x 11 |   143    |  143  |    143    | PASS
+        90 | 15 x  1 |    15    |   15  |     15    | PASS
+       100 | 15 x 15 |   225    |  225  |    225    | PASS
+
+  Phase 2 : exhaustive sweep, all 16 x 16 = 256 combinations
+  (only mismatches are printed)
+
+======================================================================
+  Summary
+======================================================================
+  Vectors applied          : 266
+  Array multiplier errors  : 0
+  Shift-add multiplier err : 0
+  RESULT : PASS - both multipliers match a * b for every vector
+======================================================================
+tb/tb_multiplier_4bit.v:112: $finish called at 2660000 (1ps)
